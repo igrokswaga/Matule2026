@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Title 1 -->
+    <style name="TextAppearance.Matule.Title1.Semibold" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/matule_black</item>
+    </style>
+
+    <style name="TextAppearance.Matule.Title1.ExtraBold" parent="TextAppearance.Matule.Title1.Semibold">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Title 2 -->
+    <style name="TextAppearance.Matule.Title2.Regular" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/matule_black</item>
+    </style>
+
+    <style name="TextAppearance.Matule.Title2.Semibold" parent="TextAppearance.Matule.Title2.Regular">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Matule.Title2.ExtraBold" parent="TextAppearance.Matule.Title2.Regular">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Text -->
+    <style name="TextAppearance.Matule.Text.Regular" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/matule_black</item>
+    </style>
+
+    <style name="TextAppearance.Matule.Text.Medium" parent="TextAppearance.Matule.Text.Regular">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Caption -->
+    <style name="TextAppearance.Matule.Caption.Regular" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/matule_description</item>
+    </style>
+
+    <style name="TextAppearance.Matule.Caption.Semibold" parent="TextAppearance.Matule.Caption.Regular">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Matule.Caption2.Regular" parent="TextAppearance.Matule.Caption.Regular">
+        <item name="android:textSize">10sp</item>
+    </style>
+
+    <style name="TextAppearance.Matule.Caption2.Bold" parent="TextAppearance.Matule.Caption2.Regular">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

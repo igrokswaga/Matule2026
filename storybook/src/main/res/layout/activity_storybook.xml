@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:name=".StorybookActivity"
+    android:theme="@style/Theme.Storybook"
+    android:exported="true">>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ====== INP UTS ====== -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Инпуты"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- 1) Placeholder -->
+        <com.example.uikit.MatuleInputView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:matuleHint="Введите имя"
+            app:matuleState="normal"/>
+
+        <!-- 2) Filled -->
+        <com.example.uikit.MatuleInputView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:matuleText="Иван"
+            app:matuleState="normal"/>
+
+        <!-- 3) Label + Focus -->
+        <com.example.uikit.MatuleInputView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:matuleLabel="Имя"
+            app:matuleHint="Введите имя"
+            app:matuleState="focused"/>
+
+        <!-- 4) Error -->
+        <com.example.uikit.MatuleInputView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:matuleLabel="Имя"
+            app:matuleHint="Имя"
+            app:matuleErrorText="Введите ваше имя"
+            app:matuleState="error"/>
+
+        <!-- 5) Disabled -->
+        <com.example.uikit.MatuleInputView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:matuleLabel="Имя"
+            app:matuleHint="Введите имя"
+            app:matuleState="disabled"/>
+
+        <!-- 6) Password -->
+        <com.example.uikit.MatuleInputView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:matuleHint="Пароль"
+            app:matulePassword="true"
+            app:matuleText="oNQZnz$H x2"
+            app:matuleState="normal"/>
+
+        <!-- Разделитель -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="24dp"/>
+
+        <!-- ====== BUTTONS ====== -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Кнопки"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Big / Primary -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Big"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <com.example.uikit.MatuleButtonView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:matuleButtonText="Подтвердить"
+            app:matuleButtonType="primary"
+            app:matuleButtonState="enabled"/>
+
+        <com.example.uikit.MatuleButtonView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:matuleButtonText="Подтвердить"
+            app:matuleButtonType="secondary"
+            app:matuleButtonState="disabled"/>
+
+        <com.example.uikit.MatuleButtonView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:matuleButtonText="Подтвердить"
+            app:matuleButtonType="ghost"
+            app:matuleButtonState="enabled"/>
+
+        <com.example.uikit.MatuleButtonView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:matuleButtonText="Подтвердить"
+            app:matuleButtonType="ghost"
+            app:matuleButtonState="disabled"/>
+
+        <!-- Small / Chips -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Small / Chips"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.example.uikit.MatuleButtonView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:matuleButtonText="Добавить"
+                app:matuleButtonType="ghost"
+                app:matuleButtonState="enabled"/>
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="1dp"/>
+
+            <com.example.uikit.MatuleButtonView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:matuleButtonText="Убрать"
+                app:matuleButtonType="ghost"
+                app:matuleButtonState="enabled"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <com.example.uikit.MatuleButtonView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:matuleButtonText="Популярные"
+                app:matuleButtonType="chips"
+                app:matuleButtonState="enabled"/>
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="1dp"/>
+
+            <com.example.uikit.MatuleButtonView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:matuleButtonText="Популярные"
+                app:matuleButtonType="chips"
+                app:matuleButtonState="disabled"/>
+        </LinearLayout>
+
+        <!-- Cart -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cart"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <com.example.uikit.MatuleButtonView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:matuleButtonText="В корзину   500 ₽"
+            app:matuleButtonType="cart"
+            app:matuleButtonState="enabled"/>
+
+        <!-- Log in -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Log in"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <com.example.uikit.MatuleButtonView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:matuleButtonText="Войти с VK"
+            app:matuleButtonType="login"
+            app:matuleButtonState="enabled"/>
+
+        <com.example.uikit.MatuleButtonView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:matuleButtonText="Войти с Yandex"
+            app:matuleButtonType="login"
+            app:matuleButtonState="enabled"/>
+
+        <!-- Bubble (кружок) -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bubble"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <com.example.uikit.MatuleButtonView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:matuleButtonType="bubble"
+            app:matuleButtonState="enabled"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="24dp"/>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Селекты"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="12dp"/>
+
+    <com.example.uikit.MatuleSelectView
+        android:id="@+id/selectGenderEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:matulePlaceholder="Пол"/>
+
+    <com.example.uikit.MatuleSelectView
+        android:id="@+id/selectGenderFilled"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:matulePlaceholder="Пол"
+        app:matuleValue="Мужской"/>
+
+    <com.example.uikit.MatuleSelectView
+        android:id="@+id/selectEmoji"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:matulePlaceholder="Персонаж"
+        app:matuleValue="👨 Гарвард Троцкий"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Поиск"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"/>
+
+        <com.example.uikit.MatuleSearchView
+            android:id="@+id/searchWithClear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <com.example.uikit.MatuleSearchView
+            android:id="@+id/searchEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"/>
+
+        <com.example.uikit.MatuleHeaderView
+            android:id="@+id/header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+</ScrollView>

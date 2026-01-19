@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- Лейбл (Имя) -->
+    <TextView
+        android:id="@+id/tvLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/matule_description"
+        android:textSize="12sp"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/sp_4"/>
+
+    <!-- Контейнер поля -->
+    <FrameLayout
+        android:id="@+id/fieldContainer"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_normal">
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/et"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:paddingStart="@dimen/sp_16"
+            android:paddingEnd="44dp"
+            android:paddingTop="0dp"
+            android:paddingBottom="0dp"
+            android:gravity="center_vertical"
+            android:textColor="@color/matule_black"
+            android:textSize="14sp"
+            android:singleLine="true"/>
+
+        <ImageView
+            android:id="@+id/ivEndIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="@dimen/sp_12"
+            android:src="@drawable/eye_off_an_inner_journey___iconsvg_co"
+            android:contentDescription="toggle password"
+            android:visibility="gone"/>
+    </FrameLayout>
+
+    <!-- Ошибка -->
+    <TextView
+        android:id="@+id/tvError"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/matule_error"
+        android:textSize="12sp"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/sp_4"/>
+</LinearLayout>

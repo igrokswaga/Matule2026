@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Matule" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/matule_accent</item>
+        <item name="colorOnPrimary">@color/matule_white</item>
+        <item name="colorError">@color/matule_error</item>
+
+        <item name="android:textColor">@color/matule_black</item>
+    </style>
+</resources>

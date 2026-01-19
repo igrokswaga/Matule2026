@@ -1,0 +1,21 @@
+<resources>
+    <declare-styleable name="MatuleInputView">
+        <attr name="matuleLabel" format="string"/>
+        <attr name="matuleHint" format="string"/>
+        <attr name="matuleText" format="string"/>
+        <attr name="matuleErrorText" format="string"/>
+        <attr name="matulePassword" format="boolean"/>
+
+        <attr name="matuleState" format="enum">
+            <enum name="normal" value="0"/>
+            <enum name="focused" value="1"/>
+            <enum name="error" value="2"/>
+            <enum name="disabled" value="3"/>
+        </attr>
+    </declare-styleable>
+    <declare-styleable name="MatuleSelectView">
+        <attr name="matulePlaceholder" format="string"/>
+        <attr name="matuleValue" format="string"/>
+    </declare-styleable>
+
+</resources>
